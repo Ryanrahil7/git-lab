@@ -1,4 +1,2 @@
 Name: ryan 
 "Favourite subject: Computer Science" 
-"Year: First semester" 
-skilss: Git and Github
